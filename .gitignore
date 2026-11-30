@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.hprof
+# Release signing material. The repository is public: never commit these.
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+output-metadata.json
